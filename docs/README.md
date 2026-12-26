@@ -48,7 +48,7 @@ CDT is a C++ library for generating and refining constraint or conforming Delaun
 <a name="what-can-cdt-do"></a>
 
 ## What can CDT do?
-<picture><source media="(prefers-color-scheme: dark)" srcset="./images/show-case-dark.svg"><img src="./images/show-case.svg" alt="CDT show-case: constrained and conforming triangulations, convex hulls, automatically removing holes, refinement" style='height: 100%; width: 100%; max-height: 300px; object-fit: contain'/></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./images/show-case-phone-dark.svg"><source media="(max-width: 600px)" srcset="./images/show-case-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./images/show-case-dark.svg"><img src="./images/show-case.svg" alt="CDT show-case: constrained and conforming triangulations, convex hulls, automatically removing holes, refinement" style='display: block; width: 100%; max-width: 1675px; margin: auto'/></picture>
 
 - Constrained Delaunay Triangulations: force edges into Delaunay triangulation
 - Conforming Delaunay Triangulations: add new points into Delaunay triangulation until the edge is present in triangulation
@@ -59,7 +59,7 @@ CDT is a C++ library for generating and refining constraint or conforming Delaun
 <a name="properly-handling-the-corner-cases"></a>
 
 ## Properly Handling the Corner-Cases
-<picture><source media="(prefers-color-scheme: dark)" srcset="./images/corner-cases-dark.svg"><img src="./images/corner-cases.svg" alt="CDT supported corner cases: points on edges, overlapping edges, resolving edge intersections" style='height: 100%; width: 100%; max-height: 300px; object-fit: contain'/></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./images/corner-cases-phone-dark.svg"><source media="(max-width: 600px)" srcset="./images/corner-cases-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./images/corner-cases-dark.svg"><img src="./images/corner-cases.svg" alt="CDT supported corner cases: points on edges, overlapping edges, resolving edge intersections" style='display: block; width: 100%; max-width: 1054px; margin: auto'/></picture>
 
 - Points exactly on the edges
 - Exactly overlapping edges
@@ -68,7 +68,7 @@ CDT is a C++ library for generating and refining constraint or conforming Delaun
 <a name="refinement"></a>
 
 ## Refinement
-<picture><source media="(prefers-color-scheme: dark)" srcset="./images/refinement-dark.svg"><img src="./images/refinement.svg" alt="CDT refinement: minimum angle and maximum triangle area criteria" style='height: 100%; width: 100%; max-height: 300px; object-fit: contain'/></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./images/refinement-phone-dark.svg"><source media="(max-width: 600px)" srcset="./images/refinement-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./images/refinement-dark.svg"><img src="./images/refinement.svg" alt="CDT refinement: minimum angle and maximum triangle area criteria" style='display: block; width: 100%; max-width: 787px; margin: auto'/></picture>
 
 `CDT::Triangulation::refineTriangles` improves the shape of the triangles by inserting new points (Steiner points).
 
@@ -85,7 +85,7 @@ CDT is a C++ library for generating and refining constraint or conforming Delaun
 
 **Limits of refinement**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./images/refinement-limits-dark.svg"><img src="./images/refinement-limits.svg" alt="Sharp corner of the input that refinement can not improve" style='height: 100%; width: 100%; max-height: 200px; object-fit: contain'/></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./images/refinement-limits-phone-dark.svg"><source media="(max-width: 600px)" srcset="./images/refinement-limits-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./images/refinement-limits-dark.svg"><img src="./images/refinement-limits.svg" alt="Sharp corner of the input that refinement can not improve" style='display: block; width: 100%; max-width: 512px; margin: auto'/></picture>
 
 Some places can not be refined: e.g., a sharp angle between two constraint edges comes from the input and can not be made any larger.
 - `CDT::Triangulation::refineTriangles` returns `CDT::Unrefined` with the counts of the refinements that could not be performed
